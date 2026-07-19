@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BrainPal</string>
+    <string name="accessibility_desc">BrainPal monitors scrolling in social media apps to help you set limits and track focus goals.</string>
+</resources>

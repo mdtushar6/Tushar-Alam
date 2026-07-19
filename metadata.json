@@ -1,0 +1,6 @@
+{
+  "name": "BrainPal",
+  "description": "An advanced focus coach and scroll guarding application to beat social media addiction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
